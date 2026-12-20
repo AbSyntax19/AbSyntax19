@@ -1,0 +1,154 @@
+{
+  "username": "AbSyntax19",
+  "displayName": "ABDUR",
+  "fullName": "Abdur Rahman",
+  "role": "Full-stack developer building impactful digital products",
+  "location": "Mysore, India",
+  "avatar": "profile/avatar.jpg",
+  "githubUrl": "https://github.com/AbSyntax19",
+  "highlights": [
+    "Building SafeHer & VoltWise",
+    "1st Place · Technovate 2026"
+  ],
+  "currentlyBuilding": [
+    "SafeHer",
+    "VoltWise"
+  ],
+  "currentlyLearning": [
+    "Data Structures and Algorithms",
+    "AI-powered development"
+  ],
+  "achievements": [
+    "Shipped VoltWise",
+    "Won 1st place at Technovate 2026"
+  ],
+  "gitLog": [
+    {
+      "hash": "a1b2c3d",
+      "ref": "HEAD -> main",
+      "prefix": "feat:",
+      "message": "Currently building SafeHer & VoltWise",
+      "highlight": "SafeHer & VoltWise"
+    },
+    {
+      "hash": "e4f5a6b",
+      "ref": "tag: v2026",
+      "prefix": "award:",
+      "message": "Won 1st place at Technovate 2026",
+      "highlight": "Technovate 2026"
+    },
+    {
+      "hash": "7c8d9e0",
+      "ref": "shipped",
+      "prefix": "release:",
+      "message": "Shipped VoltWise to production",
+      "highlight": "VoltWise"
+    },
+    {
+      "hash": "3f4a5b6",
+      "ref": "study",
+      "prefix": "learn:",
+      "message": "Data Structures, Algorithms & AI-powered dev",
+      "highlight": "AI-powered dev"
+    },
+    {
+      "hash": "0d1e2f3",
+      "ref": "origin",
+      "prefix": "init:",
+      "message": "Full-stack developer in Mysore, India · F1 fan",
+      "highlight": "Mysore, India"
+    }
+  ],
+  "techStack": [
+    { "name": "TypeScript", "icon": "typescript", "category": "lang", "level": 4 },
+    { "name": "JavaScript", "icon": "javascript", "category": "lang", "level": 4 },
+    { "name": "Python", "icon": "python", "category": "lang", "level": 3 },
+    { "name": "Java", "icon": "java", "category": "lang", "level": 3 },
+    { "name": "C++", "icon": "cplusplus", "category": "lang", "level": 3 },
+    { "name": "C", "icon": "c", "category": "lang", "level": 3 },
+    { "name": "HTML5", "icon": "html5", "category": "web", "level": 4 },
+    { "name": "CSS", "icon": "css", "category": "web", "level": 4 },
+    { "name": "React", "icon": "react", "category": "web", "level": 4 },
+    { "name": "Next.js", "icon": "nextdotjs", "category": "web", "level": 3 },
+    { "name": "Node.js", "icon": "nodedotjs", "category": "backend", "level": 4 },
+    { "name": "FastAPI", "icon": "fastapi", "category": "backend", "level": 3 },
+    { "name": "Vite", "icon": "vite", "category": "tool", "level": 4 },
+    { "name": "MongoDB", "icon": "mongodb", "category": "data", "level": 3 },
+    { "name": "Firebase", "icon": "firebase", "category": "cloud", "level": 3 },
+    { "name": "Google Cloud", "icon": "googlecloud", "category": "cloud", "level": 2 },
+    { "name": "Figma", "icon": "figma", "category": "design", "level": 3 },
+    { "name": "Git", "icon": "git", "category": "tool", "level": 4 }
+  ],
+  "projects": [
+    {
+      "id": "project-1",
+      "name": "VoltWise",
+      "repo": "VoltWise",
+      "status": "SHIPPED",
+      "description": "Shipped full-stack product focused on smart energy & productivity workflows.",
+      "tags": ["Full-Stack", "Shipped"],
+      "url": "https://github.com/AbSyntax19",
+      "accentLevel": 4
+    },
+    {
+      "id": "project-2",
+      "name": "SafeHer",
+      "repo": "SafeHer",
+      "status": "BUILDING",
+      "description": "Safety-first digital product currently in active development.",
+      "tags": ["Full-Stack", "In Progress"],
+      "url": "https://github.com/AbSyntax19",
+      "accentLevel": 4
+    },
+    {
+      "id": "project-3",
+      "name": "SetHai",
+      "repo": "SetHai",
+      "status": "PROJECT",
+      "description": "Streamlined web application designed for everyday clarity and speed.",
+      "tags": ["Web App", "UI/UX"],
+      "url": "https://github.com/AbSyntax19",
+      "accentLevel": 3
+    },
+    {
+      "id": "project-4",
+      "name": "spotify-atmos",
+      "repo": "spotify-atmos",
+      "status": "OPEN SOURCE",
+      "description": "Immersive fullscreen Spotify experience with React, WebGL, synchronized lyrics and ambient lighting.",
+      "tags": ["React", "WebGL", "Spicetify"],
+      "url": "https://github.com/AbSyntax19/spotify-atmos",
+      "accentLevel": 4
+    }
+  ],
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@AbSyntax19",
+      "icon": "github",
+      "url": "https://github.com/AbSyntax19"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/absyntax19",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/absyntax19"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@abdur.rahman3008",
+      "icon": "instagram",
+      "url": "https://instagram.com/abdur.rahman3008"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "Email me",
+      "icon": "gmail",
+      "url": "mailto:abdurrahmanwork3008@gmail.com"
+    }
+  ]
+}
