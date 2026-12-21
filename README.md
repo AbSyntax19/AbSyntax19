@@ -7,7 +7,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg"><img alt="Abdur Rahman technology stack" src="./profile/cards/stack-dark.svg" width="100%" /></picture>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img alt="@AbSyntax19 GitHub statistics: 90 contributions, 18 public repos, 4 followers" src="./profile/cards/stats-dark.svg" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img alt="@AbSyntax19 GitHub statistics: 91 contributions, 18 public repos, 4 followers" src="./profile/cards/stats-dark.svg" width="49%" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img alt="@AbSyntax19 language distribution across 100 contribution squares" src="./profile/cards/languages-dark.svg" width="49%" /></picture>
 </p>
 
