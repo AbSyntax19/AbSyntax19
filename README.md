@@ -7,11 +7,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg"><img alt="Abdur Rahman technology stack" src="./profile/cards/stack-dark.svg" width="100%" /></picture>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img alt="@AbSyntax19 GitHub statistics: 91 contributions, 18 public repos, 4 followers" src="./profile/cards/stats-dark.svg" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg"><img alt="@AbSyntax19 GitHub statistics: 94 contributions, 18 public repos, 4 followers" src="./profile/cards/stats-dark.svg" width="49%" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg"><img alt="@AbSyntax19 language distribution across 100 contribution squares" src="./profile/cards/languages-dark.svg" width="49%" /></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img alt="@AbSyntax19 contribution calendar and streak: current 1 day, longest 5 days" src="./profile/cards/streak-dark.svg" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg"><img alt="@AbSyntax19 contribution calendar and streak: current 2 days, longest 5 days" src="./profile/cards/streak-dark.svg" width="100%" /></picture>
 
 <p align="center">
   <a href="https://github.com/AbSyntax19"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg"><img alt="VoltWise — SHIPPED project card" src="./profile/cards/project-1-dark.svg" width="49%" /></picture></a>
